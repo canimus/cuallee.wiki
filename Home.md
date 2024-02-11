@@ -1,7 +1,7 @@
 ## Welcome
 <p>Thank for visiting our Wiki Pages, we will be presenting different use case scenarios of how to use or setup `cuallee`.</p>
 
-### Contents
+## Contents
 1. [SnowFlake](Snowflake)
 
 ## History
