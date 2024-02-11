@@ -59,4 +59,21 @@ def main(session: snowpark.Session):
 ```
 
 
+# Notebooks
 
+## Requirements
+- `pip install cuallee`
+- `pip install cuallee[snowpark]` or `pip install snowflake-snowpark-python`
+- Set environment variables to start a session
+    - `SF_ACCOUNT` obtained by clicking into the bottom left part of your snowflake account and selecting `Copy account url`
+    - Then remove the `https://` part and also the `snowflakecomputing.com` part of the URL
+    - It should end up in something like this: `SF_ACCOUNT=1234567.region-name.cloud`
+    - `SF_USER` your snowflake username
+    - `SF_PASSWORD` your snowflake password
+    - `SF_ROLE` your snowflake role i.e. `ACCOUNTADMIN`
+    - `SF_WAREHOUSE` your designated warehouse for running data quality checks i.e. `COMPUTE_WH` 
+    - `SF_DATABASE` your database selection for running checks i.e. `SNOWFLAKE_SAMPLE_DATA`
+
+
+## Demo
+- [Google Colab Example](https://colab.research.google.com/drive/1WW3BH79yD0d9r-Ql7KoDt27QT5__6c8w?usp=sharing)
