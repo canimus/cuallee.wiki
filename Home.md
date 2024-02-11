@@ -11,7 +11,7 @@ Last but not least, regardless of the technology behind, the main principle behi
 ## Contents
 1. [pyspark](PySpark)
 1. [databricks](Databricks)
-1. [snowFlake](Snowflake)
+1. [snowflake](Snowflake)
 1. [pandas](Pandas)
 1. [duckdb](DuckDB)
 1. [polars](Polars)
