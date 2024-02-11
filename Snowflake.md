@@ -31,7 +31,7 @@ Working inside Snowflake, is the activity of running data quality checks using S
 1. In the __Stage Packages__ add the following library dependencies to use `cuallee`:
     1. `@demo_stage/cuallee-0.8.5-py3-none-any.whl` 
     1. `@demo_stage/wheel_loader.py` 
-1. After both selections the added libraries appear under the bottom of the drop-down inside the __Installed Packages__
+1. After completing the package setup for both Anaconda and Stage, the added libraries should appear under the bottom of the drop-down inside the __Installed Packages__
 1. At this point you are ready to go! below a snippet to test the use of `cuallee` inside Snowflake
 
 ```python
