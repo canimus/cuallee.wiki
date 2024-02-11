@@ -58,6 +58,5 @@ def main(session: snowpark.Session):
 
 ```
 
-# Notebooks
 
 
